@@ -1054,7 +1054,7 @@
     },
     {
       "id": "esim",
-      "title": "開通eSIM, 旅平險",
+      "title": "開通eSIM",
       "detail": "Google Doc 待辦第 4 項",
       "category": "文件",
       "due": "—",
@@ -1086,16 +1086,8 @@
     },
     {
       "id": "doc-task-8",
-      "title": "帶泳衣、毛巾(一人一條)、拖鞋、保冰袋 (車上食物保鮮用)、頭燈",
+      "title": "帶泳衣、毛巾(一人一條)、拖鞋、保冰袋 (車上食物保鮮用)、頭燈、沙蠅防蚊液",
       "detail": "Google Doc 待辦第 8 項",
-      "category": "行李",
-      "due": "—",
-      "critical": false
-    },
-    {
-      "id": "doc-task-9",
-      "title": "帶沙蠅防蚊液",
-      "detail": "Google Doc 待辦第 9 項",
       "category": "行李",
       "due": "—",
       "critical": false
@@ -1103,7 +1095,7 @@
     {
       "id": "parking",
       "title": "查各景點的停車場",
-      "detail": "Google Doc 待辦第 10 項",
+      "detail": "Google Doc 待辦第 9 項",
       "category": "開車",
       "due": "—",
       "critical": true
@@ -1111,7 +1103,7 @@
     {
       "id": "glacier-form",
       "title": "12/6 填寫冰川健行風險同意書",
-      "detail": "Google Doc 待辦第 11 項",
+      "detail": "Google Doc 待辦第 10 項",
       "category": "文件",
       "due": "12/6",
       "critical": true
@@ -1119,24 +1111,24 @@
     {
       "id": "ferg",
       "title": "1/7 早上 打電話Fergburger 預約外帶",
-      "detail": "Google Doc 待辦第 12 項",
+      "detail": "Google Doc 待辦第 11 項",
       "category": "預約",
       "due": "1/7",
       "critical": false
     },
     {
       "id": "deer",
-      "title": "12/8 皇后鎮Deer park heights預約 1/7（一個月前開放預約）",
-      "detail": "Google Doc 待辦第 13 項",
+      "title": "12/31 皇后鎮Deer park heights預約 1/7（一週前開放預約）",
+      "detail": "Google Doc 待辦第 12 項",
       "category": "預約",
-      "due": "12/8",
+      "due": "12/31",
       "critical": true,
       "url": "https://deerparkheights.co.nz/"
     },
     {
       "id": "hotpools",
       "title": "12/18 預約 1/15 的 He Puna Taimoana Hot Pools 基督城溫泉預約 adults only 選項 8:00 pm 入場",
-      "detail": "Google Doc 待辦第 14 項",
+      "detail": "Google Doc 待辦第 13 項",
       "category": "預約",
       "due": "12/18",
       "critical": true
@@ -1858,6 +1850,6 @@
   },
   "_meta": {
     "source": "https://docs.google.com/document/d/1DliYnD_FpiU2wPb2cpuZdPl5L4AOvVVdCC-znfRWa5I/export?format=txt",
-    "updatedAt": "2026-12-12T08:52:46.520Z"
+    "updatedAt": "2026-12-13T00:41:25.715Z"
   }
 }

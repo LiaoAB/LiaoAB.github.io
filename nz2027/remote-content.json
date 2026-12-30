@@ -1116,10 +1116,10 @@
     },
     {
       "id": "deer",
-      "title": "12/31 皇后鎮Deer park heights預約 1/7（一週前開放預約）",
+      "title": "1/1取車後預約1/7的 皇后鎮Deer park heights（一週前開放預約）",
       "detail": "Google Doc 待辦第 11 項",
       "category": "預約",
-      "due": "12/31",
+      "due": "—",
       "critical": true,
       "url": "https://deerparkheights.co.nz/"
     }
@@ -1845,6 +1845,6 @@
   },
   "_meta": {
     "source": "https://docs.google.com/document/d/1DliYnD_FpiU2wPb2cpuZdPl5L4AOvVVdCC-znfRWa5I/export?format=txt",
-    "updatedAt": "2026-12-29T19:17:44.566Z"
+    "updatedAt": "2026-12-30T15:23:44.551Z"
   }
 }
